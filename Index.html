@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الكلمة (Al-Kalimah) - Media Pembelajaran Bahasa Arab Kelas XII</title>
+  <!-- Google Fonts: Amiri (Arab) & Plus Jakarta Sans (Indonesia) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Latar Ornamen Geometris Islami Minimalis -->
+  <div class="islamic-pattern-bg" aria-hidden="true"></div>
+
+  <!-- Navigasi Utama -->
+  <header class="navbar" id="main-navbar" style="display: none;">
+    <div class="container nav-content">
+      <div class="brand" onclick="navigateTo('page-home')">
+        <span class="arabic-brand">الكلمة</span>
+        <span class="brand-sub">Bahasa Arab XII</span>
+      </div>
+      <nav class="nav-links" aria-label="Menu Utama">
+        <button class="nav-btn active" data-target="page-materi" onclick="navigateTo('page-materi')">Materi</button>
+        <button class="nav-btn" data-target="page-game" onclick="navigateTo('page-game')">Klasifikasi</button>
+        <button class="nav-btn" data-target="page-latihan" onclick="navigateTo('page-latihan')">Latihan</button>
+        <button class="nav-btn" data-target="page-evaluasi" onclick="navigateTo('page-evaluasi')">Evaluasi</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-wrapper">
+
+    <!-- 1. HALAMAN PEMBUKA -->
+    <section id="page-home" class="page active">
+      <div class="hero-card">
+        <div class="badge-top">Bahasa Arab • Kelas XII SMA/MA</div>
+        <h1 class="hero-arabic" lang="ar" dir="rtl">الكَلِمَةُ</h1>
+        <h2 class="hero-title">Mengenal dan Memahami Kata dalam Bahasa Arab</h2>
+        <p class="hero-subtitle">Media Pembelajaran Interaktif Bahasa Arab Kelas XII</p>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <h3>Capaian Pembelajaran</h3>
+            <p>Peserta didik memahami <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span> (kata) dan pembagiannya dalam struktur bahasa Arab secara tepat.</p>
+          </div>
+          <div class="info-box">
+            <h3>Tujuan Pembelajaran</h3>
+            <ol class="tujuan-list">
+              <li>Menjelaskan pengertian <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span>.</li>
+              <li>Memahami pembagian <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span> dalam bahasa Arab.</li>
+              <li>Membedakan <span class="arabic-inline" lang="ar" dir="rtl">اِسْم</span>, <span class="arabic-inline" lang="ar" dir="rtl">فِعْل</span>, dan <span class="arabic-inline" lang="ar" dir="rtl">حَرْف</span>.</li>
+              <li>Mengidentifikasi jenis kata dalam kalimat bahasa Arab.</li>
+              <li>Menerapkan pemahaman melalui latihan dan evaluasi interaktif.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" onclick="startLearning()">
+            Mulai Belajar &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MENU MATERI INTERAKTIF -->
+    <section id="page-materi" class="page">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Materi Pembelajaran Interaktif</h2>
+          <p class="section-desc">Pelajari konsep dasar <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span> melalui kartu interaktif berikut.</p>
+        </div>
+        <!-- Tombol Integrasi Google Docs (Mudah diganti di script.js atau langsung di href) -->
+        <a id="btn-google-docs" href="[LINK GOOGLE DOCS MATERI الكلمة]" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold">
+          📄 Buka Materi Lengkap di Google Docs
+        </a>
+      </div>
+
+      <!-- Tab Sub-Materi -->
+      <div class="materi-tabs">
+        <button class="tab-btn active" onclick="showMateriTab('tab-pengertian', this)">1. Pengertian</button>
+        <button class="tab-btn" onclick="showMateriTab('tab-pembagian', this)">2. Pembagian</button>
+        <button class="tab-btn" onclick="showMateriTab('tab-ism', this)">3. اِسْم (Isim)</button>
+        <button class="tab-btn" onclick="showMateriTab('tab-fiil', this)">4. فِعْل (Fi'il)</button>
+        <button class="tab-btn" onclick="showMateriTab('tab-harf', this)">5. حَرْف (Harf)</button>
+      </div>
+
+      <!-- Konten Tab 1: Pengertian -->
+      <div id="tab-pengertian" class="materi-panel active">
+        <div class="card materi-card">
+          <span class="card-tag">Konsep Dasar</span>
+          <h3>Pengertian <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span> (Al-Kalimah)</h3>
+          <div class="arabic-highlight" lang="ar" dir="rtl">
+            اَلْكَلِمَةُ هِيَ لَفْظٌ يَدُلُّ عَلَى مَعْنًى
+          </div>
+          <p class="translation"><strong>Artinya:</strong> "Kata adalah lafaz (ucapan) yang menunjukkan suatu makna."</p>
+          <p class="body-text">
+            Dalam ilmu Nahwu, istilah <em>Al-Kalimah</em> (الكلمة) merujuk pada satu satuan kata tunggal, berbeda dengan istilah "kalimat" dalam bahasa Indonesia (yang dalam bahasa Arab disebut <em>Jumlah</em> / جُمْلَة).
+          </p>
+          <button class="btn btn-secondary btn-sm" onclick="toggleDetail('detail-pengertian')">
+            Lihat Penjelasan Mendalam
+          </button>
+          <div id="detail-pengertian" class="detail-box hidden">
+            <ul>
+              <li><strong>Lafaz (لَفْظٌ):</strong> Bunyi atau ucapan yang tersusun dari huruf-huruf hijaiyah yang diucapkan lisan atau dituliskan.</li>
+              <li><strong>Menunjukkan Makna (يَدُلُّ عَلَى مَعْنًى):</strong> Lafaz tersebut memiliki arti yang dipahami. Jika ada rangkaian huruf tanpa makna (seperti <span class="arabic-inline" lang="ar" dir="rtl">دَيْزٌ</span> kebalikan dari <span class="arabic-inline" lang="ar" dir="rtl">زَيْدٌ</span>), maka tidak disebut <em>Kalimah</em>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Konten Tab 2: Pembagian -->
+      <div id="tab-pembagian" class="materi-panel">
+        <div class="card materi-card">
+          <span class="card-tag">Klasifikasi Utama</span>
+          <h3>Pembagian <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span></h3>
+          <div class="arabic-highlight" lang="ar" dir="rtl">
+            اَلْكَلِمَةُ تَنْقَسِمُ إِلَى ثَلَاثَةِ أَقْسَامٍ : اِسْمٌ ، وَفِعْلٌ ، وَحَرْفٌ
+          </div>
+          <p class="translation"><strong>Artinya:</strong> "Kata terbagi menjadi tiga macam: Isim, Fi'il, dan Harf."</p>
+          
+          <div class="three-cols">
+            <div class="mini-card">
+              <div class="mini-arabic" lang="ar" dir="rtl">اِسْمٌ</div>
+              <h4>Isim (Kata Benda/Sifat)</h4>
+              <p>Menunjukkan makna mandiri dan <strong>tidak terikat waktu</strong>.</p>
+            </div>
+            <div class="mini-card">
+              <div class="mini-arabic" lang="ar" dir="rtl">فِعْلٌ</div>
+              <h4>Fi'il (Kata Kerja)</h4>
+              <p>Menunjukkan makna perbuatan dan <strong>berkaitan dengan waktu</strong> (lampau, sedang/akan, perintah).</p>
+            </div>
+            <div class="mini-card">
+              <div class="mini-arabic" lang="ar" dir="rtl">حَرْفٌ</div>
+              <h4>Harf (Kata Tugas)</h4>
+              <p>Menunjukkan makna <strong>apabila disertai kata lain</strong> dalam kalimat.</p>
+            </div>
+          </div>
+
+          <button class="btn btn-secondary btn-sm" onclick="toggleDetail('detail-pembagian')">
+            Lihat Perbandingan Cepat
+          </button>
+          <div id="detail-pembagian" class="detail-box hidden">
+            <p>Untuk memudahkan identifikasi pada teks gundul maupun berharakat di kelas XII, perhatikan <strong>keterikatan waktu</strong> dan <strong>kemandirian makna</strong>: Isim berdiri sendiri tanpa waktu, Fi'il terikat zaman (<em>Madhi, Mudhari', Amr</em>), dan Harf berfungsi sebagai penghubung antar kata.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Konten Tab 3: Isim -->
+      <div id="tab-ism" class="materi-panel">
+        <div class="card materi-card">
+          <span class="card-tag">Bagian Pertama</span>
+          <h3><span class="arabic-inline" lang="ar" dir="rtl">اَلْاِسْمُ</span> (Isim)</h3>
+          <p class="body-text">Kata benda atau kata yang menunjukkan makna tertentu (manusia, hewan, tumbuhan, benda mati, tempat, atau sifat) tanpa terikat waktu.</p>
+          
+          <div class="examples-grid">
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">مُحَمَّدٌ</span>
+              <span class="ex-trans">Muhammad (Nama orang)</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">كِتَابٌ</span>
+              <span class="ex-trans">Buku / Kitab (Benda)</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">مَدْرَسَةٌ</span>
+              <span class="ex-trans">Sekolah (Tempat)</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">طَالِبٌ</span>
+              <span class="ex-trans">Siswa / Pelajar (Pelaku)</span>
+            </div>
+          </div>
+
+          <button class="btn btn-secondary btn-sm" onclick="toggleDetail('detail-ism')">
+            Lihat Ciri-Ciri Isim (Tanda Pengenal)
+          </button>
+          <div id="detail-ism" class="detail-box hidden">
+            <ul>
+              <li>Dapat menerima <strong>Tanwin</strong> (<span class="arabic-inline" lang="ar" dir="rtl">ـً ـٍ ـٌ</span>), contoh: <span class="arabic-inline" lang="ar" dir="rtl">كِتَابٌ</span>.</li>
+              <li>Dapat diawali <strong>Alif Lam</strong> (<span class="arabic-inline" lang="ar" dir="rtl">الـ</span>), contoh: <span class="arabic-inline" lang="ar" dir="rtl">اَلْمَدْرَسَةُ</span>.</li>
+              <li>Dapat berharakat <strong>Kasrah / Jar</strong> setelah huruf jar, contoh: <span class="arabic-inline" lang="ar" dir="rtl">فِي الْمَدْرَسَةِ</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Konten Tab 4: Fi'il -->
+      <div id="tab-fiil" class="materi-panel">
+        <div class="card materi-card">
+          <span class="card-tag">Bagian Kedua</span>
+          <h3><span class="arabic-inline" lang="ar" dir="rtl">اَلْفِعْلُ</span> (Fi'il)</h3>
+          <p class="body-text">Kata kerja yang menunjukkan terjadinya suatu peristiwa atau pekerjaan yang berkaitan dengan waktu tertentu.</p>
+          
+          <div class="examples-grid three-ex">
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">كَتَبَ</span>
+              <span class="ex-trans">Telah menulis (Fi'il Madhi - Lampau)</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">يَكْتُبُ</span>
+              <span class="ex-trans">Sedang/akan menulis (Fi'il Mudhari')</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">اُكْتُبْ</span>
+              <span class="ex-trans">Tulislah! (Fi'il Amr - Perintah)</span>
+            </div>
+          </div>
+
+          <button class="btn btn-secondary btn-sm" onclick="toggleDetail('detail-fiil')">
+            Lihat Penjelasan Pembagian Waktu Fi'il
+          </button>
+          <div id="detail-fiil" class="detail-box hidden">
+            <ul>
+              <li><strong>Fi'il Madhi (<span class="arabic-inline" lang="ar" dir="rtl">فِعْلٌ مَاضٍ</span>):</strong> Pekerjaan yang sudah selesai di masa lampau (<span class="arabic-inline" lang="ar" dir="rtl">كَتَبَ، ذَهَبَ، قَرَأَ</span>).</li>
+              <li><strong>Fi'il Mudhari' (<span class="arabic-inline" lang="ar" dir="rtl">فِعْلٌ مُضَارِعٌ</span>):</strong> Pekerjaan sedang berlangsung atau akan datang, biasanya diawali huruf <span class="arabic-inline" lang="ar" dir="rtl">أ، ن، ي، ت</span> (<span class="arabic-inline" lang="ar" dir="rtl">يَكْتُبُ، تَقْرَأُ</span>).</li>
+              <li><strong>Fi'il Amr (<span class="arabic-inline" lang="ar" dir="rtl">فِعْلُ أَمْرٍ</span>):</strong> Kata kerja perintah untuk dilakukan setelah waktu berbicara (<span class="arabic-inline" lang="ar" dir="rtl">اُكْتُبْ، اِجْلِسْ</span>).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Konten Tab 5: Harf -->
+      <div id="tab-harf" class="materi-panel">
+        <div class="card materi-card">
+          <span class="card-tag">Bagian Ketiga</span>
+          <h3><span class="arabic-inline" lang="ar" dir="rtl">اَلْحَرْفُ</span> (Harf)</h3>
+          <p class="body-text">Kata tugas yang tidak memiliki makna sempurna kecuali jika digabungkan dengan kata lain (Isim atau Fi'il) dalam kalimat.</p>
+          
+          <div class="examples-grid five-ex">
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">مِنْ</span>
+              <span class="ex-trans">Dari</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">إِلَى</span>
+              <span class="ex-trans">Ke</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">فِي</span>
+              <span class="ex-trans">Di / Di dalam</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">عَلَى</span>
+              <span class="ex-trans">Di atas</span>
+            </div>
+            <div class="example-item">
+              <span class="ex-arabic" lang="ar" dir="rtl">وَ</span>
+              <span class="ex-trans">Dan</span>
+            </div>
+          </div>
+
+          <button class="btn btn-secondary btn-sm" onclick="toggleDetail('detail-harf')">
+            Lihat Contoh Penerapan dalam Kalimat
+          </button>
+          <div id="detail-harf" class="detail-box hidden">
+            <p class="arabic-sentence" lang="ar" dir="rtl">ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ وَقَرَأَ الْكِتَابَ فِي الْفَصْلِ</p>
+            <p><strong>Analisis Kalimat:</strong></p>
+            <ul>
+              <li><span class="arabic-inline" lang="ar" dir="rtl">ذَهَبَ، قَرَأَ</span> = <strong>Fi'il</strong> (kata kerja lampau)</li>
+              <li><span class="arabic-inline" lang="ar" dir="rtl">الطَّالِبُ، الْمَدْرَسَةِ، الْكِتَابَ، الْفَصْلِ</span> = <strong>Isim</strong> (kata benda)</li>
+              <li><span class="arabic-inline" lang="ar" dir="rtl">إِلَى، وَ، فِي</span> = <strong>Harf</strong> (kata tugas penghubung)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav-action">
+        <button class="btn btn-primary" onclick="navigateTo('page-game')">
+          Lanjut ke Permainan Klasifikasi Kata &rarr;
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. PERMAINAN KLASIFIKASI KATA -->
+    <section id="page-game" class="page">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Permainan Klasifikasi Kata</h2>
+          <p class="section-desc">Kelompokkan kata berikut ke dalam <span class="arabic-inline" lang="ar" dir="rtl">اِسْم</span>, <span class="arabic-inline" lang="ar" dir="rtl">فِعْل</span>, atau <span class="arabic-inline" lang="ar" dir="rtl">حَرْف</span>.</p>
+        </div>
+        <div class="score-pill">
+          Skor: <strong id="game-score">0</strong> / <span id="game-total">100</span>
+        </div>
+      </div>
+
+      <div class="card game-card" id="game-area">
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="game-progress"></div>
+        </div>
+        <div class="question-meta">
+          <span>Kata ke-<span id="game-num">1</span> dari <span id="game-max">8</span></span>
+        </div>
+
+        <div class="word-display-box">
+          <div class="target-arabic-word" id="game-word" lang="ar" dir="rtl">كِتَابٌ</div>
+          <div class="target-word-meaning" id="game-meaning">(Arti: Buku)</div>
+        </div>
+
+        <div class="classification-buttons" id="game-options">
+          <button class="class-btn" onclick="checkGameAnswer('Isim')">
+            <span class="btn-ar" lang="ar" dir="rtl">اِسْمٌ</span>
+            <span class="btn-id">Isim (Kata Benda)</span>
+          </button>
+          <button class="class-btn" onclick="checkGameAnswer('Fiil')">
+            <span class="btn-ar" lang="ar" dir="rtl">فِعْلٌ</span>
+            <span class="btn-id">Fi'il (Kata Kerja)</span>
+          </button>
+          <button class="class-btn" onclick="checkGameAnswer('Harf')">
+            <span class="btn-ar" lang="ar" dir="rtl">حَرْفٌ</span>
+            <span class="btn-id">Harf (Kata Tugas)</span>
+          </button>
+        </div>
+
+        <div id="game-feedback" class="feedback-box hidden">
+          <h4 id="game-fb-title"></h4>
+          <p id="game-fb-desc"></p>
+          <button class="btn btn-primary btn-sm" id="game-next-btn" onclick="nextGameQuestion()">
+            Soal Berikutnya &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Layar Selesai Game -->
+      <div class="card text-center hidden" id="game-complete-card">
+        <h3>Permainan Klasifikasi Selesai!</h3>
+        <p class="final-mini-score">Skor Akhir Permainan: <strong id="game-final-score">0</strong></p>
+        <p id="game-final-msg">Bagus! Kamu sudah mulai mahir membedakan jenis kata dalam bahasa Arab.</p>
+        <div class="btn-group-center">
+          <button class="btn btn-secondary" onclick="initGame()">Main Lagi</button>
+          <button class="btn btn-primary" onclick="navigateTo('page-latihan')">Lanjut ke Latihan Pilihan Ganda &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LATIHAN PILIHAN GANDA (10 SOAL) -->
+    <section id="page-latihan" class="page">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Latihan Pilihan Ganda</h2>
+          <p class="section-desc">Jawab 10 soal latihan berikut untuk menguji pemahamanmu dengan pembahasan langsung.</p>
+        </div>
+        <div class="score-pill">
+          Skor Latihan: <strong id="latihan-score">0</strong>
+        </div>
+      </div>
+
+      <div class="card quiz-card" id="latihan-area">
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="latihan-progress"></div>
+        </div>
+        <div class="question-meta">
+          <span>Soal <span id="latihan-num">1</span> dari 10</span>
+          <span class="topic-badge" id="latihan-topic">Pengertian Al-Kalimah</span>
+        </div>
+
+        <div class="question-text" id="latihan-question"></div>
+        <div class="options-list" id="latihan-options"></div>
+
+        <div id="latihan-feedback" class="feedback-box hidden">
+          <h4 id="latihan-fb-title"></h4>
+          <p id="latihan-fb-desc"></p>
+          <button class="btn btn-primary btn-sm" id="latihan-next-btn" onclick="nextLatihan()">
+            Lanjut &rarr;
+          </button>
+        </div>
+      </div>
+
+      <div class="card text-center hidden" id="latihan-complete-card">
+        <h3>Latihan Pilihan Ganda Selesai!</h3>
+        <p class="final-mini-score">Skor Latihan Kamu: <strong id="latihan-final-score">0</strong> / 100</p>
+        <p>Kamu sudah siap untuk mengerjakan Evaluasi Akhir dan menyimpan nilai ke daftar nilai guru.</p>
+        <div class="btn-group-center">
+          <button class="btn btn-secondary" onclick="initLatihan()">Ulangi Latihan</button>
+          <button class="btn btn-primary" onclick="navigateTo('page-evaluasi')">Mulai Evaluasi Akhir &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EVALUASI AKHIR -->
+    <section id="page-evaluasi" class="page">
+      <!-- Form Identitas Sebelum Mulai Evaluasi -->
+      <div class="card form-card" id="eval-intro-card">
+        <span class="card-tag">Penilaian Akhir Kompetensi</span>
+        <h2 class="section-title">Evaluasi Akhir: <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span></h2>
+        <p class="body-text">
+          Evaluasi terdiri dari <strong>10 soal acak</strong>. Pastikan seluruh soal terisi sebelum menekan tombol kirim. Hasil evaluasi dapat langsung disimpan ke rekap nilai guru.
+        </p>
+
+        <form id="student-identity-form" onsubmit="startEvaluation(event)">
+          <div class="form-group">
+            <label for="student-name">Nama Lengkap Siswa / Kode Siswa <span class="required">*</span></label>
+            <input type="text" id="student-name" required placeholder="Contoh: Ahmad Fauzan atau XII-A-04" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label for="student-class">Kelas <span class="required">*</span></label>
+            <select id="student-class" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option value="XII IPA 1">XII IPA 1</option>
+              <option value="XII IPA 2">XII IPA 2</option>
+              <option value="XII IPS 1">XII IPS 1</option>
+              <option value="XII IPS 2">XII IPS 2</option>
+              <option value="XII Agama">XII Agama</option>
+              <option value="Kelas XII">Kelas XII (Umum)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            Mulai Kerjakan Evaluasi
+          </button>
+        </form>
+      </div>
+
+      <!-- Lembar Soal Evaluasi (10 Soal Acak) -->
+      <div id="eval-questions-wrapper" class="hidden">
+        <div class="eval-sticky-bar">
+          <div>
+            <strong id="display-student-info">Siswa</strong>
+          </div>
+          <div>
+            Terjawab: <strong id="eval-answered-count">0</strong> / 10
+          </div>
+        </div>
+
+        <form id="eval-quiz-form" onsubmit="submitEvaluation(event)">
+          <div id="eval-questions-container"></div>
+          
+          <div id="eval-validation-msg" class="alert-warning hidden">
+            ⚠️ Masih ada soal yang belum dijawab. Silakan lengkapi seluruh 10 soal terlebih dahulu.
+          </div>
+
+          <div class="eval-submit-area">
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              Kirim Jawaban &amp; Lihat Hasil
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. HALAMAN HASIL BELAJAR -->
+    <section id="page-hasil" class="page">
+      <div class="card result-card">
+        <div class="result-header">
+          <span class="card-tag">Laporan Hasil Evaluasi</span>
+          <h2>Hasil Belajar Siswa</h2>
+          <p class="result-subtitle">Materi: <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span> (Al-Kalimah)</p>
+        </div>
+
+        <div class="student-summary-box">
+          <div class="summary-row">
+            <span>Nama / Kode Siswa</span>
+            <strong id="res-name">-</strong>
+          </div>
+          <div class="summary-row">
+            <span>Kelas</span>
+            <strong id="res-class">-</strong>
+          </div>
+          <div class="summary-row">
+            <span>Kategori Hasil Belajar</span>
+            <span id="res-category" class="category-badge">-</span>
+          </div>
+        </div>
+
+        <div class="score-circle-wrap">
+          <div class="score-circle">
+            <span class="score-label">Nilai Akhir</span>
+            <span class="score-number" id="res-score">0</span>
+            <span class="score-scale">Skala 0–100</span>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box stat-correct">
+            <span class="stat-val" id="res-correct">0</span>
+            <span class="stat-lbl">Jawaban Benar</span>
+          </div>
+          <div class="stat-box stat-wrong">
+            <span class="stat-val" id="res-wrong">0</span>
+            <span class="stat-lbl">Jawaban Salah</span>
+          </div>
+          <div class="stat-box stat-percent">
+            <span class="stat-val" id="res-percent">0%</span>
+            <span class="stat-lbl">Ketuntasan</span>
+          </div>
+        </div>
+
+        <div class="motivation-box" id="res-motivation">
+          Pesan motivasi akan muncul di sini.
+        </div>
+
+        <!-- Status Pengiriman Google Sheets -->
+        <div id="save-status-box" class="save-status hidden"></div>
+
+        <div class="result-actions">
+          <button type="button" class="btn btn-secondary" onclick="retryEvaluation()">
+            ↻ Ulangi Evaluasi
+          </button>
+          <button type="button" id="btn-save-sheets" class="btn btn-gold" onclick="saveResultToSheets()">
+            💾 Simpan Hasil
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Media Pembelajaran Interaktif Bahasa Arab Kelas XII — Materi <span class="arabic-inline" lang="ar" dir="rtl">الكَلِمَة</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
